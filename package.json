@@ -1,0 +1,16 @@
+{
+  "name": "plaincheck",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Plaincheck — 공문·보도자료의 문장 길이·피동·번역투·어려운 말을 여덟 신호로 판정하고 고칠 문장과 낱말을 짚는다 (정적 페이지, 전송 0)",
+  "license": "MIT",
+  "scripts": {
+    "test": "vitest run --pool=forks",
+    "e2e": "python3 scripts/e2e_check.py",
+    "check": "python3 harness/check.py"
+  },
+  "devDependencies": {
+    "vitest": "^2.1.9"
+  }
+}

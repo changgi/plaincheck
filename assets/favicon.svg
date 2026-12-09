@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Plaincheck">
+<rect width="64" height="64" rx="13" fill="#22304d"/>
+<rect x="14" y="15" width="36" height="4" rx="2" fill="#f6f3e9"/>
+<rect x="14" y="25" width="28" height="4" rx="2" fill="#f6f3e9"/>
+<rect x="14" y="35" width="32" height="4" rx="2" fill="#c45c3a"/>
+<rect x="14" y="45" width="20" height="4" rx="2" fill="#f6f3e9"/>
+<circle cx="47" cy="47" r="7" fill="none" stroke="#cfdcd2" stroke-width="3"/>
+<path d="M52 52l6 6" stroke="#cfdcd2" stroke-width="3" stroke-linecap="round"/>
+</svg>
