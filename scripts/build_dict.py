@@ -48,7 +48,7 @@ DICT = {
     "전송": "sent",
     # ── 표본 카드 ────────────────────────────────────────────────
     "표본 공문 판정 요약": "Sample notice verdict summary",
-    "표본 · 한빛공단 교육 안내문": "Sample · Hanbit Corporation training notice",
+    "표본 · 한빛공단 교육 안내문": "Sample · Hanbit Corporation notice (in Korean)",
     "11문장 · 525자": "11 sentences · 525 chars",
     "지적 8문장": "8 flagged sentences",
     "문장 길이": "Length",

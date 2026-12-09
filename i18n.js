@@ -128,7 +128,7 @@
 "판정하기": "Judge",
 "평균": "Average",
 "평균 길이": "Average",
-"표본 · 한빛공단 교육 안내문": "Sample · Hanbit Corporation training notice",
+"표본 · 한빛공단 교육 안내문": "Sample · Hanbit Corporation notice (in Korean)",
 "표본 — 다듬은 공문": "Sample — a notice in plain words",
 "표본 — 손볼 곳이 많은 공문": "Sample — a notice with work to do",
 "표본 공문 판정 요약": "Sample notice verdict summary",
